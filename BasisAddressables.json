@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "path": "Prefabs/Examples/BasisSDKMIrror.prefab",
+      "address": "Packages/com.basis.tests/Mirror/BasisSDKMIrror.prefab",
+      "group": "Basis Foundation Assets",
+      "labels": []
+    },
+    {
+      "path": "Prefabs/Examples/Toggle Example.prefab",
+      "address": "Packages/com.basis.tests/Prefabs/Toggle Example.prefab",
+      "group": "Basis Foundation Assets",
+      "labels": []
+    }
+  ]
+}
